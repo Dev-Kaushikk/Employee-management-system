@@ -107,38 +107,37 @@ The **Employee Management System (EMS)** is a full-stack web application designe
 ## 📸 Screenshots
 ### Admin Screenshots
 
-| Page | Screenshot |
+| Login Page | Admin Dashboard |
 |---|---|
-| Login Page | ![Login Page](./Screenshots/Admin_login.png) |
-| Admin Dashboard | ![Admin Dashboard](./Screenshots/Admin_Dashboard-1.png) |
-| Employee List | ![Employee List](./Screenshots/Employee_List.png) |
-| Add Employee | ![Add Employee](./Screenshots/Add_New_Employee.png) |
-| Update Employee | ![Update Employee](./Screenshots/Update_Employee.png) |
-| Financial Insights | ![Financial Insights](./Screenshots/Financial_insights.png) |
-| Generate Salary | ![Generate Salary](./Screenshots/Generate_Salary-1.png) |
-| Manage Attendance | ![Manage Attendance](./Screenshots/Manage_attendance.png) |
-| Attendance History | ![Attendance History](./Screenshots/Admin_attendance_history-1.png) |
-| Performance | ![Performance](./Screenshots/performance.png) |
-| Notice | ![Notice](./Screenshots/Notice.png) |
-| Salary History | ![Salary History](./Screenshots/Admin_salary_history-1.png) |
-| Leave Management | ![Leave Management](./Screenshots/Leave_management.png) |
-| Holidays | ![Holidays](./Screenshots/Holidays.png) |
-| Activity Logs | ![Activity Logs](./Screenshots/Activity_log.png) |
+| ![Login Page](./screenshots/Admin_login.png) | ![Admin Dashboard](./screenshots/Admin_Dashboard-1.png) |
+| Employee List | Add Employee |
+| ![Employee List](./screenshots/Employee_List.png) | ![Add Employee](./screenshots/Add_New_Employee.png) |
+| Update Employee | Financial Insights |
+| ![Update Employee](./screenshots/Update_Employee.png) | ![Financial Insights](./screenshots/Financial_insights.png) |
+| Generate Salary | Manage Attendance |
+| ![Generate Salary](./screenshots/Generate_Salary-1.png) | ![Manage Attendance](./screenshots/Manage_attendance.png) |
+| Attendance History | Performance |
+| ![Attendance History](./screenshots/Admin_attendance_history-1.png) | ![Performance](./screenshots/performance.png) |
+| Notice | Salary History |
+| ![Notice](./screenshots/Notice.png) | ![Salary History](./screenshots/Admin_salary_history-1.png) |
+| Leave Management | Holidays |
+| ![Leave Management](./screenshots/Leave_management.png) | ![Holidays](./screenshots/Holidays.png) |
+| Activity Logs |  |
+| ![Activity Logs](./screenshots/Activity_log.png) |  |
 
 ### Employee Screenshots
 
-| Page | Screenshot |
+| Employee Login | Employee Dashboard |
 |---|---|
-| Employee Login | ![Employee Login](./Screenshots/Employee_login.png) |
-| Employee Dashboard | ![Employee Dashboard](./Screenshots/Employee_dashboard.png) |
-| Employee Attendance | ![Employee Attendance](./Screenshots/Employee_attendance.png) |
-| Employee Leave Management | ![Employee Leave Management](./Screenshots/Employee_leavePortal.png) |
-| Employee Salary History | ![Employee Salary History](./Screenshots/Emp_salary_history.png) |
-| Payslip | ![Payslip](./Screenshots/Emp_Payslip.png) |
-| Employee Performance | ![Employee Performance](./Screenshots/Emp_Performance.png) |
-| Notice Announcement | ![Notice Announcement](./Screenshots/Notice_announcement.png) |
-| Employee Profile | ![Employee Profile](./Screenshots/Emp_profile.png) |
-| Settings | ![Settings](./Screenshots/Settings.png) |
+| ![Employee Login](./screenshots/Employee_login.png) | ![Employee Dashboard](./screenshots/Employee_dashboard.png) |
+| Employee Attendance | Employee Leave Management |
+| ![Employee Attendance](./screenshots/Employee_attendance.png) | ![Employee Leave Management](./screenshots/Employee_leavePortal.png) |
+| Employee Salary History | Payslip |
+| ![Employee Salary History](./screenshots/Emp_salary_history.png) | ![Payslip](./screenshots/Emp_Payslip.png) |
+| Employee Performance | Notice Announcement |
+| ![Employee Performance](./screenshots/Emp_Performance.png) | ![Notice Announcement](./screenshots/Notice_announcement.png) |
+| Employee Profile | Settings |
+| ![Employee Profile](./screenshots/Emp_profile.png) | ![Settings](./screenshots/Settings.png) |
 
 ---
 
