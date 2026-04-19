@@ -67,25 +67,25 @@ The **Employee Management System (EMS)** is a full-stack web application designe
 │              Employee Management System                 │
 ├─────────────────────────────────────────────────────────┤
 │                                                         │
-│  ┌──────────────────┐          ┌──────────────────┐   │
-│  │   ADMIN PORTAL   │          │ EMPLOYEE PORTAL  │   │
-│  │                  │          │                  │   │
-│  │ • Full Access    │          │ • Limited Access │   │
-│  │ • Data Control   │          │ • Self-Service   │   │
-│  │ • Reporting      │          │ • View Only      │   │
-│  └──────────────────┘          └──────────────────┘   │
-│           │                              │             │
-│           └──────────────┬───────────────┘             │
-│                          │                             │
-│           ┌──────────────▼───────────────┐             │
-│           │   Secure Database (MySQL)    │             │
-│           │  • User Management           │             │
-│           │  • Attendance Records        │             │
-│           │  • Leave Requests            │             │
-│           │  • Payroll Data              │             │
-│           │  • Performance Reviews       │             │
-│           │  • Activity Logs             │             │
-│           └─────────────────────────────┘             │
+│  ┌──────────────────┐          ┌──────────────────┐     │
+│  │   ADMIN PORTAL   │          │ EMPLOYEE PORTAL  │     │
+│  │                  │          │                  │     │
+│  │ • Full Access    │          │ • Limited Access │     │
+│  │ • Data Control   │          │ • Self-Service   │     │
+│  │ • Reporting      │          │ • View Only      │     │
+│  └──────────────────┘          └──────────────────┘     │
+│           │                              │              │
+│           └──────────────┬───────────────┘              │
+│                          │                              │
+│           ┌──────────────▼───────────────┐              │
+│           │   Secure Database (MySQL)    │              │
+│           │  • User Management           │              │
+│           │  • Attendance Records        │              │
+│           │  • Leave Requests            │              │
+│           │  • Payroll Data              │              │
+│           │  • Performance Reviews       │              │
+│           │  • Activity Logs             │              │
+│           └──────────────────────────────┘              │
 │                                                         │
 └─────────────────────────────────────────────────────────┘
 ```
@@ -105,22 +105,108 @@ The **Employee Management System (EMS)** is a full-stack web application designe
 ---
 
 ## 📸 Screenshots
+Quick navigation:
 
-### Admin Dashboard
-![Admin Dashboard Placeholder](https://via.placeholder.com/800x400?text=Admin+Dashboard+-+Analytics+%26+Statistics)
-*Comprehensive dashboard with employee statistics, attendance overview, and key metrics*
+- [Authentication](#authentication)
+- [Admin Overview](#admin-overview)
+- [Employee Management](#employee-management)
+- [Attendance Management](#attendance-management)
+- [Leave Management](#leave-management)
+- [Payroll](#payroll)
+- [Performance](#performance)
+- [Profile and Settings](#profile-and-settings)
+- [Notices and Holidays](#notices-and-holidays)
 
-### Employee Dashboard
-![Employee Dashboard Placeholder](https://via.placeholder.com/800x400?text=Employee+Dashboard+-+Personal+Overview)
-*Employee personal dashboard with salary info, attendance summary, and pending tasks*
+<details open>
+<summary>Authentication</summary>
 
-### Attendance Management
-![Attendance Management Placeholder](https://via.placeholder.com/800x400?text=Attendance+Management+-+Record+Tracking)
-*Attendance marking interface with date-based filtering and status overview*
+| Screenshot | Screenshot |
+|---|---|
+| ![Admin Login](./screenshots/Admin_login.png)<br>Admin Login | ![Employee Login](./screenshots/Employee_login.png)<br>Employee Login |
 
-### Payroll & Salary
-![Payroll Page Placeholder](https://via.placeholder.com/800x400?text=Payroll+System+-+Salary+Management)
-*Salary slip generation and payroll processing interface*
+</details>
+
+<details>
+<summary>Admin Overview</summary>
+
+| Screenshot | Screenshot |
+|---|---|
+| ![Admin Dashboard 1](./screenshots/Admin_Dashboard-1.png)<br>Admin Dashboard 1 | ![Admin Dashboard 2](./screenshots/Admin_Dashboard-2.png)<br>Admin Dashboard 2 |
+| ![Dark Theme Admin](./screenshots/Dark_theme_Admin.png)<br>Dark Theme Admin | ![Financial Insights](./screenshots/Financial_insights.png)<br>Financial Insights |
+| ![Activity Log](./screenshots/Activity_log.png)<br>Activity Log |  |
+
+</details>
+
+<details>
+<summary>Employee Management</summary>
+
+| Screenshot | Screenshot |
+|---|---|
+| ![Employee List](./screenshots/Employee_List.png)<br>Employee List | ![Add New Employee](./screenshots/Add_New_Employee.png)<br>Add New Employee |
+| ![Update Employee](./screenshots/Update_Employee.png)<br>Update Employee |  |
+
+</details>
+
+<details>
+<summary>Attendance Management</summary>
+
+| Screenshot | Screenshot |
+|---|---|
+| ![Manage Attendance](./screenshots/Manage_attendance.png)<br>Manage Attendance | ![Admin Attendance History 1](./screenshots/Admin_attendance_history-1.png)<br>Admin Attendance History 1 |
+| ![Admin Attendance History 2](./screenshots/Admin_attendance_history-2.png)<br>Admin Attendance History 2 | ![Admin Attendance History 3](./screenshots/Admin_attendance_history-3.png)<br>Admin Attendance History 3 |
+| ![Employee Attendance](./screenshots/Employee_attendance.png)<br>Employee Attendance |  |
+
+</details>
+
+<details>
+<summary>Leave Management</summary>
+
+| Screenshot | Screenshot |
+|---|---|
+| ![Leave Management](./screenshots/Leave_management.png)<br>Leave Management | ![Employee Leave Portal](./screenshots/Employee_leavePortal.png)<br>Employee Leave Portal |
+
+</details>
+
+<details>
+<summary>Payroll</summary>
+
+| Screenshot | Screenshot |
+|---|---|
+| ![Generate Salary 1](./screenshots/Generate_Salary-1.png)<br>Generate Salary 1 | ![Generate Salary 2](./screenshots/Generate_Salary-2.png)<br>Generate Salary 2 |
+| ![Admin Salary History 1](./screenshots/Admin_salary_history-1.png)<br>Admin Salary History 1 | ![Admin Salary History 2](./screenshots/Admin_salary_history-2.png)<br>Admin Salary History 2 |
+| ![Employee Salary History](./screenshots/Emp_salary_history.png)<br>Employee Salary History | ![Employee Payslip 1](./screenshots/Emp_Payslip.png)<br>Employee Payslip 1 |
+| ![Employee Payslip 2](./screenshots/Emp_Payslip-2.png)<br>Employee Payslip 2 |  |
+
+</details>
+
+<details>
+<summary>Performance</summary>
+
+| Screenshot | Screenshot |
+|---|---|
+| ![Performance Review Overview](./screenshots/performance.png)<br>Performance Review Overview | ![Employee Performance](./screenshots/Emp_Performance.png)<br>Employee Performance |
+
+</details>
+
+<details>
+<summary>Profile and Settings</summary>
+
+| Screenshot | Screenshot |
+|---|---|
+| ![Employee Profile 1](./screenshots/Emp_profile.png)<br>Employee Profile 1 | ![Employee Profile 2](./screenshots/Emp_profile-2.png)<br>Employee Profile 2 |
+| ![Settings](./screenshots/Settings.png)<br>Settings | ![Dark Theme Employee](./screenshots/Dark_theme_employee.png)<br>Dark Theme Employee |
+
+</details>
+
+<details>
+<summary>Notices and Holidays</summary>
+
+| Screenshot | Screenshot |
+|---|---|
+| ![Notice Board](./screenshots/Notice.png)<br>Notice Board | ![Notice Announcement](./screenshots/Notice_announcement.png)<br>Notice Announcement |
+| ![Holidays](./screenshots/Holidays.png)<br>Holidays |  |
+
+</details>
 
 ---
 
@@ -142,44 +228,20 @@ The **Employee Management System (EMS)** is a full-stack web application designe
 ## 📂 Folder Structure
 
 ```
-ems/
-├── frontend/                    # User-facing interface
-│   ├── dashboard.php            # Admin dashboard
-│   ├── employee-dashboard.php   # Employee dashboard
-│   ├── attendance.php           # Attendance tracking
-│   ├── leave-management.php     # Leave request interface
-│   ├── salary.php               # Salary information
-│   ├── performance-reviews.php  # Performance feedback
-│   ├── settings.php             # User settings
-│   ├── login.php                # Authentication form
-│   ├── layout.php               # Master template
-│   ├── footer.php               # Footer component
-│   ├── CSS/                     # Stylesheets
-│   │   └── style.css            # Main stylesheet
-│   └── assets/                  # Images and media
-│       └── profile/             # User profile pictures
-│
-├── backend/                     # Server-side logic
-│   ├── db.php                   # Database connection & helpers
-│   ├── login.php                # Authentication handler
-│   ├── logout.php               # Session termination
-│   ├── add_employee.php         # Employee creation
-│   ├── update-employee.php      # Employee editing
-│   ├── delete-employee.php      # Employee removal
-│   ├── mark_attendance.php      # Attendance marking
-│   ├── admin_mark_attendance.php # Bulk attendance management
-│   ├── generate_salary.php      # Payroll processing
-│   ├── add_review.php           # Performance review creation
-│   ├── update_settings.php      # Settings persistence
-│   ├── update_pass.php          # Password management
-│   ├── upload_profile_image.php # Image handling
-│   ├── leave_process.php        # Leave request processing
-│   ├── post_notice.php          # Notice management
-│   └── export_employees.php     # Data export
-│
-├── index.php                    # Application entry point
-├── Employee-management.sql      # Database schema
-└── README.md                    # This file
+employee-management-system/
+├── backend/
+├── frontend/
+├── assets/
+│   └── profile/
+├── css/
+│   └── style.css
+├── database/
+│   └── employee_management.sql
+├── screenshots/
+├── .gitignore
+├── README.md
+├── LICENSE
+└── index.php
 ```
 
 ---
@@ -215,7 +277,7 @@ cd ems
 2. Create a new database named `ems`
 3. Import the database schema:
    - Go to the **Import** tab
-   - Select `Employee-management.sql` from the project root
+   - Select `database/employee_management.sql` from the project root
    - Click **Import**
 
 ### Step 4: Configure Database Connection

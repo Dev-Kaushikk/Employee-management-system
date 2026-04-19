@@ -1,4 +1,4 @@
-/* RESET */
+
 *{
 margin:0;
 padding:0;
@@ -13,13 +13,11 @@ width: 100%;
 overflow-x: auto;
 }
 
-/* LAYOUT */
 .layout{
 display: block;
 position: relative;
 }
 
-/* SIDEBAR */
 .sidebar{
 width:260px;
 height:100vh;
@@ -99,7 +97,6 @@ border-left: 3px solid #667eea;
     margin: 20px 25px;
 }
 
-/* MAIN */
 .main{
 margin-left:260px;
 width: calc(100% - 260px);
@@ -108,7 +105,6 @@ display: flex;
 flex-direction: column;
 }
 
-/* TOPBAR */
 .topbar{
 display:flex;
 justify-content:space-between;
@@ -226,7 +222,6 @@ z-index: 999;
     text-transform: capitalize;
 }
 
-/* RESPONSIVE */
 @media (max-width: 768px) {
     .sidebar {
         transform: translateX(-100%);
@@ -258,14 +253,11 @@ z-index: 999;
     }
 }
 
-/* CONTENT */
 .content{
 padding:25px;
 width: 100%;
 flex: 1;
 }
-
-/* CARDS */
 
 .card{
 background:white;
@@ -282,7 +274,6 @@ font-size:28px;
 color:#3b82f6;
 }
 
-/* TABLE */
 .table-wrapper{
 background:white;
 padding:20px;
@@ -311,74 +302,18 @@ tr:hover{
 background:#f9fafb;
 }
 
-/* BUTTONS */
-
-/* FORM GENERAL */
-input, select{
-width:100%;
-padding:10px;
-margin-bottom:12px;
-border:1px solid #d1d5db;
-border-radius:6px;
-font-size:14px;
-}
-
-/* EMPLOYEE FORM */
-
-/* SALARY GRID */
-.salary-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:20px;
-}
-
-.salary-grid h4{
-margin-bottom:10px;
-font-size:14px;
-color:#374151;
-}
-
-/* CHART */
-
-/* DEPT LEGEND */
-/* MODERN UI */
-
 .page-title{
 font-size:24px;
 font-weight:600;
 margin-bottom:20px;
 }
 
-.salary-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:20px;
-}
-
-.salary-grid h4{
-margin-bottom:8px;
-font-size:14px;
-color:#475569;
-}
-/* MODERN FORM UI */
-
 .salary-grid h4{
 margin-bottom:10px;
 font-size:14px;
 color:#475569;
 }
-/* ADDRESS BOX */
 
-/* FINAL SALARY */
-
-/* GRID IMPROVEMENT */
-/* MAIN BOX */
-
-/* GRID */
-
-/* LEFT SIDE */
-
-/* CARD */
 .card{
 background:white;
 padding:20px;
@@ -386,7 +321,6 @@ border-radius:12px;
 box-shadow:0 5px 15px rgba(0,0,0,0.08);
 }
 
-/* INPUT */
 .card input,
 .card select{
 width:100%;
@@ -395,10 +329,6 @@ margin-bottom:10px;
 border:1px solid #ddd;
 border-radius:6px;
 }
-
-/* FINAL BOX */
-
-/* BUTTONS */
 
 .row{
 display:flex;
@@ -417,71 +347,8 @@ padding:6px;
 width:120px;
 }
 
-/* SALARY */
-
-/* TOP TWO BOXES */
-
-/* BOX */
-
-/* FULL WIDTH */
-
-/* INPUT */
-
-/* SALARY GRID */
-.salary-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:30px;
-}
-
-/* FINAL ROW */
-/* LIMIT WIDTH */
-/* ============================= */
-/* ADD EMPLOYEE PAGE ONLY FIX */
-/* ============================= */
-
-/* TOP BOXES */
-
-/* COMMON BOX */
-
-/* INPUT */
-
-/* SALARY GRID */
-
-/* FINAL ROW */
-/* ===== ADD EMPLOYEE PAGE FIX ===== */
-
-/* ADDRESS */
-
-/* SALARY */
-
-/* FINAL */
-/* MODERN FONT */
-
-/* HEADINGS */
-
-/* LABELS */
-
-/* INPUT TEXT */
-
-/* PLACEHOLDER */
-
-/* BUTTON */
-/* SECTION HEADINGS SPACING FIX */
-/* ===== SALARY SECTION IMPROVEMENT ===== */
-
-/* Main Title */
-
-/* Section Titles (Allowance / Deductions) */
-
-/* Inputs spacing */
-
-/* Add spacing between sections */
-
-/* ===== GLOBAL FORM IMPROVEMENT ===== */
-
-/* Inputs everywhere */
 input, select {
+    width: 100%;
     font-size: 14px;
     padding: 10px 12px;
     margin-bottom: 12px;
@@ -489,22 +356,17 @@ input, select {
     border: 1px solid #d1d5db;
 }
 
-/* Textarea fix */
+.salary-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
 
-/* Button spacing */
 input:focus, select:focus {
     outline: none;
     border-color: #3b82f6;
     box-shadow: 0 0 0 2px rgba(59,130,246,0.1);
 }
-/* Prevent boxes from stretching */
-/* Reduce overall padding */
-
-/* Reduce title spacing */
-
-/* Section titles (Allowance / Deductions) */
-
-/* MIGRATED PAGE CSS */
 
 .required-star {
     color: #ef4444;
@@ -518,7 +380,6 @@ input:focus, select:focus {
     display: none;
 }
 
-/* Dashboard */
 .dashboard-hero {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
@@ -693,7 +554,6 @@ input:focus, select:focus {
     color: #999;
 }
 
-/* Employee Dashboard */
 .employee-dashboard {
     max-width: 1200px;
     margin: 0 auto;
@@ -705,9 +565,6 @@ input:focus, select:focus {
     to { transform: rotate(360deg); }
 }
 
-/* View Employee */
-
-/* Generate Salary status messages */
 .status-message {
     border-radius: 8px;
     font-size: 14px;
@@ -760,7 +617,6 @@ input:focus, select:focus {
     color: #667eea;
 }
 
-/* ===== Global Page Spacing Normalization ===== */
 :root {
     --ems-page-section-gap: 12px;
 }
@@ -798,7 +654,6 @@ input:focus, select:focus {
     }
 }
 
-/* Preserved View Employee Styles */
 .alert { padding: 15px 20px; border-radius: 10px; margin-bottom: 20px; font-weight: 500; display: flex; align-items: center; gap: 10px; }
 .alert-success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
 .alert-error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
@@ -841,13 +696,6 @@ table tbody tr:hover { background: #f8f9fa; }
 
 }
 
-/* Each field spacing */
-
-/* Label spacing */
-
-/* Input size */
-
-/* Compact inputs */
 input, select {
     padding: 8px 10px;
     font-size: 13px;
@@ -856,7 +704,6 @@ input, select {
     border: 1px solid #d1d5db;
 }
 
-/* Labels */
 label {
     font-size: 12px;
     color: #6b7280;
@@ -864,18 +711,6 @@ label {
     display: block;
 }
 
-/* Address grid */
-
-/* Salary spacing */
-/* Button container */
-
-/* Base button */
-
-/* Primary (Update) */
-
-/* Danger (Cancel) */
-
-/* MIGRATED FROM employee-form.css */
 .page-header {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: #ffffff;
@@ -1527,7 +1362,6 @@ body.search-mode-active .employee-search-cards {
         flex-direction: column;
     }
 }
-/* ===== Unified Theme (Final Overrides) ===== */
 
 body {
     font-family: "Inter", "Segoe UI", sans-serif;
@@ -1791,8 +1625,6 @@ td {
     }
 }
 
-/* ===== Theme 1: Midnight Ledger (Global Final) ===== */
-
 body {
     background: var(--ledger-bg) !important;
     color: var(--ledger-text) !important;
@@ -1973,7 +1805,6 @@ tr {
     color: var(--ledger-warning) !important;
 }
 
-/* Normalize repeated hardcoded inline palettes used across many pages */
 [style*="background: white"],
 [style*="background:white"] {
     background: var(--ledger-card) !important;
@@ -2034,9 +1865,6 @@ tr {
     color: #ffffff !important;
 }
 
-/* ===== Final Consistency Hard Pass ===== */
-
-/* Force same page body spacing for every screen */
 .content > :not(script):not(style):not(link) {
     max-width: 1200px !important;
     margin-left: auto !important;
@@ -2162,7 +1990,6 @@ tr {
     font-weight: 700;
 }
 
-/* Employee dashboard now uses shared layout shell */
 .employee-dash-shell {
     max-width: 1200px;
 }
@@ -2347,7 +2174,6 @@ tr {
     }
 }
 
-/* Final fix: Employee Directory hero action visibility and exact spacing */
 .content .premium-wrapper .view-emp-header-actions {
     display: flex !important;
     gap: 10px !important;
@@ -2375,7 +2201,6 @@ tr {
     color: var(--ledger-accent-strong) !important;
 }
 
-/* Inline styles moved from page files (auto-generated) */
 .u-inline-38fc9152 { background: #0f172a; padding: 40px; border-radius: 24px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; border: 1px solid rgba(255,255,255,0.05); }
 .u-inline-2b13a8d8 { background: #0f172a; padding: 40px; border-radius: 24px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; border: 1px solid rgba(255,255,255,0.05); box-shadow: 0 15px 30px rgba(0,0,0,0.2); }
 .u-inline-22b41f0e { background: #0f172a; padding: 40px; border-radius: 24px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; border: 1px solid rgba(255,255,255,0.05); width: 100%; }
@@ -2634,7 +2459,6 @@ tr {
 .u-inline-701982a2 { width:32px; height:32px; border-radius:50%; background:#6366f1; color:white; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:bold; }
 .u-inline-504d33ee { width:auto; margin:0; }
 
-/* Centralized styles migrated from page-level <style> blocks */
 .page-container { padding: 10px; max-width: 1200px; margin: 0 auto; }
 .premium-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 25px; }
 .premium-holiday-card {
@@ -2668,7 +2492,6 @@ tr {
 .p-info-section h3 { font-size: 18px; font-weight: 700; color: var(--text-color); margin-bottom: 6px; }
 .p-info-section p { font-size: 13px; color: #64748b; line-height: 1.5; }
 
-/* Holidays Page Upgrade */
 .holiday-page-wrap {
     max-width: 1250px;
     padding: 16px;
@@ -3330,7 +3153,6 @@ body.holiday-modal-open {
 .insight-card-mini .label { font-size: 10px; font-weight: 800; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; }
 .insight-card-mini .val { font-size: 20px; font-weight: 900; color: #1e293b; margin-top: 5px; }
 
-/* Shared status chips */
 .status-chip {
     display: inline-block;
     padding: 5px 12px;
@@ -3343,7 +3165,6 @@ body.holiday-modal-open {
 .status-chip-leave { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
 .status-chip-unmarked { background: rgba(148, 163, 184, 0.15); color: #94a3b8; }
 
-/* Activity log themes */
 .stream-row.log-theme-added .log-accent-bar { background: #10b981; }
 .stream-row.log-theme-deleted .log-accent-bar { background: #ef4444; }
 .stream-row.log-theme-neutral .log-accent-bar { background: #6366f1; }
@@ -3726,7 +3547,6 @@ body.holiday-modal-open {
     }
 }
 
-/* Leave stream themes */
 .leave-page-wrap .activity-hero-full {
     align-items: center !important;
     padding: 40px !important;
@@ -4172,7 +3992,6 @@ body.holiday-modal-open {
     color: #334155;
 }
 
-/* Leave form visual refinement */
 .leave-page-wrap .leave-form-panel {
     border: 1px solid var(--ledger-border);
     background: linear-gradient(180deg, color-mix(in srgb, var(--ledger-card) 94%, #ffffff 6%) 0%, var(--ledger-card) 100%);
@@ -4362,7 +4181,6 @@ body.holiday-modal-open {
     }
 }
 
-/* Recovered utility classes after inline-style migration cleanup */
 .u-inline-f5ea0b80 { color: #94a3b8; font-size: 14px; }
 .u-inline-bbab7542 { width: 60px; height: 60px; background: rgba(99, 102, 241, 0.1); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 24px; color: #818cf8; border: 1px solid rgba(99, 102, 241, 0.3); }
 .u-inline-b71d2496 { color: white; font-size: 26px; font-weight: 800; margin: 0; }
@@ -4374,8 +4192,6 @@ body.holiday-modal-open {
 .u-inline-8da67e89 { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin-bottom: 20px; }
 .u-inline-bf59d2af { display:flex; align-items:center; gap:10px; font-weight:bold; color:#667eea; cursor:pointer; }
 .u-inline-d890f8e1 { display:flex; align-items:center; gap:10px; color:#555; font-size:13px; cursor:pointer; }
-
-/* Manage Attendance: modern redesign - matches Activity/Holiday layout */
 
 .attendance-toolbar {
     display: flex;
@@ -4545,9 +4361,6 @@ body.holiday-modal-open {
 
 }
 
-/* ==========================================
-   LOGIN PAGE V3 (FULL REDESIGN)
-   ========================================== */
 body.login-v3-page {
     margin: 0;
     min-height: 100vh;
@@ -4836,9 +4649,6 @@ body.login-v3-page .error {
 
 }
 
-/* ==========================================
-   LOGIN AURA THEME (LIGHT REFERENCE STYLE)
-   ========================================== */
 body.login-aura-page {
     margin: 0;
     min-height: 100vh;
@@ -5158,9 +4968,6 @@ body.login-aura-page .error {
     }
 }
 
-/* ==========================================
-   DASHBOARD SIDEBAR + ANNOUNCEMENT TUNING
-   ========================================== */
 .sidebar-header .logo {
     font-size: 36px !important;
     font-weight: 800 !important;
@@ -5216,7 +5023,6 @@ body.login-aura-page .error {
     margin: 10px 18px !important;
 }
 
-/* Match notice panel spacing/alignment with recent employees */
 .announcement-panel,
 .dashboard-recent-panel {
     padding: 26px 30px !important;
@@ -5250,9 +5056,6 @@ body.login-aura-page .error {
     margin-top: 10px !important;
 }
 
-/* ==========================================
-   ANNOUNCEMENT PANEL POLISH
-   ========================================== */
 .announcement-panel {
     background: #f7faff !important;
     border: 1px solid #d5e0f3 !important;
@@ -5311,7 +5114,6 @@ body.login-aura-page .error {
     font-size: 13px !important;
 }
 
-/* Inner card spacing fix for announcements */
 .announcement-panel .announcement-item {
     position: relative !important;
     margin: 0 12px 12px 12px !important;
@@ -5342,7 +5144,6 @@ body.login-aura-page .error {
     margin: 0 12px !important;
 }
 
-/* Match recent employees rows with inner-card treatment */
 .dashboard-recent-panel .dashboard-recent-item {
     margin: 0 12px 12px 12px !important;
     padding: 14px 16px !important;
@@ -5360,7 +5161,6 @@ body.login-aura-page .error {
     margin-right: 14px !important;
 }
 
-/* Fix left-side text clipping on Add/Edit Employee pages */
 .content > .page-header,
 .content > .form-container {
     padding-left: 32px !important;
@@ -5375,7 +5175,6 @@ body.login-aura-page .error {
     }
 }
 
-/* Recent Employees: Added date/time metadata */
 .dashboard-recent-main {
     flex: 1 1 auto;
     min-width: 0;
@@ -5409,7 +5208,6 @@ body.login-aura-page .error {
     color: #5c7499;
 }
 
-/* Dark theme fix for Dashboard announcement + recent employees blocks */
 [data-theme="dark"] .announcement-panel {
     background: var(--ledger-card) !important;
     border-color: var(--ledger-border) !important;
@@ -5498,9 +5296,6 @@ body.login-aura-page .error {
     }
 }
 
-/* ==========================================
-   EMPLOYEE DIRECTORY REDESIGN + EXPAND DETAILS
-   ========================================== */
 .employee-directory-shell {
     border: 1px solid #d2def5 !important;
     border-radius: 18px !important;
@@ -5626,7 +5421,6 @@ body.login-aura-page .error {
     }
 }
 
-/* Employee detail dropdown: premium modern layout */
 .employee-details-card {
     padding: 16px !important;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -5760,7 +5554,6 @@ body.login-aura-page .error {
     }
 }
 
-/* Employee details row smooth open/close animation */
 .employee-details-collapsible {
     height: 0;
     opacity: 0;
@@ -5776,7 +5569,6 @@ body.login-aura-page .error {
     }
 }
 
-/* Dark theme fixes: Employee List + Add Employee */
 [data-theme="dark"] .u-inline-80a8c170,
 [data-theme="dark"] .u-inline-49de27e5,
 [data-theme="dark"] .u-inline-29289c50,
@@ -5930,7 +5722,6 @@ body.login-aura-page .error {
     color: var(--ledger-muted) !important;
 }
 
-/* Dark theme fixes: Financial Insights + Manage Attendance + Attendance History */
 [data-theme="dark"] .financial-wrapper .activity-summary-card,
 [data-theme="dark"] .attendance-wrapper .activity-summary-card,
 [data-theme="dark"] .salary-history-wrap .activity-summary-card {
@@ -6102,7 +5893,6 @@ body.login-aura-page .error {
     color: #dfe9fb !important;
 }
 
-/* Dark theme fixes: Performance + Notices + Holidays + Activity Logs */
 [data-theme="dark"] .u-inline-06959898,
 [data-theme="dark"] .u-inline-494404f9,
 [data-theme="dark"] .u-inline-74a94043,
@@ -6251,7 +6041,6 @@ body.login-aura-page .error {
     color: var(--ledger-muted) !important;
 }
 
-/* Holidays insight chips: improve readability in dark mode */
 [data-theme="dark"] .holiday-insight-chip {
     background: color-mix(in srgb, var(--ledger-accent) 20%, var(--ledger-card)) !important;
     border-color: color-mix(in srgb, var(--ledger-accent) 45%, var(--ledger-border)) !important;
@@ -6263,7 +6052,6 @@ body.login-aura-page .error {
     color: #a9bdff !important;
 }
 
-/* Dark theme fix: Payroll search result cards */
 [data-theme="dark"] .employee-search-results {
     background: var(--ledger-card) !important;
     border-color: var(--ledger-border) !important;
@@ -6315,7 +6103,6 @@ body.login-aura-page .error {
     color: var(--ledger-muted) !important;
 }
 
-/* Dark hover stability: prevent light hover backgrounds on employee screens */
 [data-theme="dark"] .menu-toggle:hover,
 [data-theme="dark"] .notification-btn:hover,
 [data-theme="dark"] .user-profile:hover {
@@ -6329,9 +6116,8 @@ body.login-aura-page .error {
     background: color-mix(in srgb, var(--ledger-card-alt) 88%, #0a1222 12%) !important;
 }
 
-/* ===== Canonical Theme Variables (Single Source of Truth) ===== */
 :root {
-    /* Legacy base variables */
+
     --bg-color: #f1f5f9;
     --card-bg: #ffffff;
     --text-color: #1f2933;
@@ -6341,7 +6127,6 @@ body.login-aura-page .error {
     --input-bg: #ffffff;
     --table-header: #0f172a;
 
-    /* Unified theme variables */
     --theme-bg: #eef3f8;
     --theme-bg-soft: #f8fafc;
     --theme-card: #ffffff;
@@ -6356,7 +6141,6 @@ body.login-aura-page .error {
     --theme-danger: #dc2626;
     --theme-warning: #f59e0b;
 
-    /* Midnight Ledger variables */
     --ledger-bg: #dbe2ea;
     --ledger-bg-soft: #eef3f8;
     --ledger-card: #f9fbff;
@@ -6377,7 +6161,7 @@ body.login-aura-page .error {
 }
 
 [data-theme="dark"] {
-    /* Legacy base variables */
+
     --bg-color: #0f172a;
     --card-bg: #1e293b;
     --text-color: #f1f5f9;
@@ -6386,7 +6170,6 @@ body.login-aura-page .error {
     --input-bg: #0f172a;
     --table-header: #000000;
 
-    /* Unified theme variables */
     --theme-bg: #0b1220;
     --theme-bg-soft: #111b2f;
     --theme-card: #16233a;
@@ -6401,7 +6184,6 @@ body.login-aura-page .error {
     --theme-danger: #ef4444;
     --theme-warning: #f59e0b;
 
-    /* Midnight Ledger variables */
     --ledger-bg: #081224;
     --ledger-bg-soft: #101b32;
     --ledger-card: #13233d;

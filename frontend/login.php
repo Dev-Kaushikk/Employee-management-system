@@ -21,7 +21,7 @@ if (isset($_SESSION['user'])) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="CSS/style.css?v=<?php echo urlencode((string) filemtime(__DIR__ . '/CSS/style.css')); ?>">
+<link rel="stylesheet" href="../css/style.css?v=<?php echo urlencode((string) filemtime(dirname(__DIR__) . '/css/style.css')); ?>">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
@@ -86,7 +86,7 @@ Employee
 </div>
 
 <div class="aura-right-pane">
-<img src="assets/login-soft-visual.svg" alt="Dashboard analytics illustration" class="aura-illustration">
+<img src="../assets/login-soft-visual.svg" alt="Dashboard analytics illustration" class="aura-illustration">
 </div>
 </section>
 </div>

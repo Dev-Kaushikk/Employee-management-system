@@ -41,7 +41,7 @@ if (($file['size'] ?? 0) > 2 * 1024 * 1024) {
     exit;
 }
 
-$targetDir = dirname(__DIR__) . '/frontend/assets/profile';
+$targetDir = dirname(__DIR__) . '/assets/profile';
 if (!is_dir($targetDir)) {
     mkdir($targetDir, 0755, true);
 }

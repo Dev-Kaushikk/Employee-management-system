@@ -20,8 +20,8 @@ $nameParts = preg_split('/\s+/', $employeeName) ?: [];
 $firstInitial = !empty($nameParts[0]) ? strtoupper(substr((string) $nameParts[0], 0, 1)) : 'E';
 $secondInitial = !empty($nameParts[1]) ? strtoupper(substr((string) $nameParts[1], 0, 1)) : '';
 $employeeInitials = $firstInitial . $secondInitial;
-$profileImageRel = 'assets/profile/emp_' . (int) $employee['emp_id'] . '.jpg';
-$profileImagePath = __DIR__ . '/' . $profileImageRel;
+$profileImageRel = '../assets/profile/emp_' . (int) $employee['emp_id'] . '.jpg';
+$profileImagePath = dirname(__DIR__) . '/' . ltrim($profileImageRel, '/');
 $hasProfileImage = file_exists($profileImagePath);
 ?>
 
