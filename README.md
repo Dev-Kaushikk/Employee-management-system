@@ -105,108 +105,40 @@ The **Employee Management System (EMS)** is a full-stack web application designe
 ---
 
 ## 📸 Screenshots
-Quick navigation:
+### Admin Screenshots
 
-- [Authentication](#authentication)
-- [Admin Overview](#admin-overview)
-- [Employee Management](#employee-management)
-- [Attendance Management](#attendance-management)
-- [Leave Management](#leave-management)
-- [Payroll](#payroll)
-- [Performance](#performance)
-- [Profile and Settings](#profile-and-settings)
-- [Notices and Holidays](#notices-and-holidays)
-
-<details open>
-<summary>Authentication</summary>
-
-| Screenshot | Screenshot |
+| Page | Screenshot |
 |---|---|
-| ![Admin Login](./screenshots/Admin_login.png)<br>Admin Login | ![Employee Login](./screenshots/Employee_login.png)<br>Employee Login |
+| Login Page | ![Login Page](./Screenshots/Admin_login.png) |
+| Admin Dashboard | ![Admin Dashboard](./Screenshots/Admin_Dashboard-1.png) |
+| Employee List | ![Employee List](./Screenshots/Employee_List.png) |
+| Add Employee | ![Add Employee](./Screenshots/Add_New_Employee.png) |
+| Update Employee | ![Update Employee](./Screenshots/Update_Employee.png) |
+| Financial Insights | ![Financial Insights](./Screenshots/Financial_insights.png) |
+| Generate Salary | ![Generate Salary](./Screenshots/Generate_Salary-1.png) |
+| Manage Attendance | ![Manage Attendance](./Screenshots/Manage_attendance.png) |
+| Attendance History | ![Attendance History](./Screenshots/Admin_attendance_history-1.png) |
+| Performance | ![Performance](./Screenshots/performance.png) |
+| Notice | ![Notice](./Screenshots/Notice.png) |
+| Salary History | ![Salary History](./Screenshots/Admin_salary_history-1.png) |
+| Leave Management | ![Leave Management](./Screenshots/Leave_management.png) |
+| Holidays | ![Holidays](./Screenshots/Holidays.png) |
+| Activity Logs | ![Activity Logs](./Screenshots/Activity_log.png) |
 
-</details>
+### Employee Screenshots
 
-<details>
-<summary>Admin Overview</summary>
-
-| Screenshot | Screenshot |
+| Page | Screenshot |
 |---|---|
-| ![Admin Dashboard 1](./screenshots/Admin_Dashboard-1.png)<br>Admin Dashboard 1 | ![Admin Dashboard 2](./screenshots/Admin_Dashboard-2.png)<br>Admin Dashboard 2 |
-| ![Dark Theme Admin](./screenshots/Dark_theme_Admin.png)<br>Dark Theme Admin | ![Financial Insights](./screenshots/Financial_insights.png)<br>Financial Insights |
-| ![Activity Log](./screenshots/Activity_log.png)<br>Activity Log |  |
-
-</details>
-
-<details>
-<summary>Employee Management</summary>
-
-| Screenshot | Screenshot |
-|---|---|
-| ![Employee List](./screenshots/Employee_List.png)<br>Employee List | ![Add New Employee](./screenshots/Add_New_Employee.png)<br>Add New Employee |
-| ![Update Employee](./screenshots/Update_Employee.png)<br>Update Employee |  |
-
-</details>
-
-<details>
-<summary>Attendance Management</summary>
-
-| Screenshot | Screenshot |
-|---|---|
-| ![Manage Attendance](./screenshots/Manage_attendance.png)<br>Manage Attendance | ![Admin Attendance History 1](./screenshots/Admin_attendance_history-1.png)<br>Admin Attendance History 1 |
-| ![Admin Attendance History 2](./screenshots/Admin_attendance_history-2.png)<br>Admin Attendance History 2 | ![Admin Attendance History 3](./screenshots/Admin_attendance_history-3.png)<br>Admin Attendance History 3 |
-| ![Employee Attendance](./screenshots/Employee_attendance.png)<br>Employee Attendance |  |
-
-</details>
-
-<details>
-<summary>Leave Management</summary>
-
-| Screenshot | Screenshot |
-|---|---|
-| ![Leave Management](./screenshots/Leave_management.png)<br>Leave Management | ![Employee Leave Portal](./screenshots/Employee_leavePortal.png)<br>Employee Leave Portal |
-
-</details>
-
-<details>
-<summary>Payroll</summary>
-
-| Screenshot | Screenshot |
-|---|---|
-| ![Generate Salary 1](./screenshots/Generate_Salary-1.png)<br>Generate Salary 1 | ![Generate Salary 2](./screenshots/Generate_Salary-2.png)<br>Generate Salary 2 |
-| ![Admin Salary History 1](./screenshots/Admin_salary_history-1.png)<br>Admin Salary History 1 | ![Admin Salary History 2](./screenshots/Admin_salary_history-2.png)<br>Admin Salary History 2 |
-| ![Employee Salary History](./screenshots/Emp_salary_history.png)<br>Employee Salary History | ![Employee Payslip 1](./screenshots/Emp_Payslip.png)<br>Employee Payslip 1 |
-| ![Employee Payslip 2](./screenshots/Emp_Payslip-2.png)<br>Employee Payslip 2 |  |
-
-</details>
-
-<details>
-<summary>Performance</summary>
-
-| Screenshot | Screenshot |
-|---|---|
-| ![Performance Review Overview](./screenshots/performance.png)<br>Performance Review Overview | ![Employee Performance](./screenshots/Emp_Performance.png)<br>Employee Performance |
-
-</details>
-
-<details>
-<summary>Profile and Settings</summary>
-
-| Screenshot | Screenshot |
-|---|---|
-| ![Employee Profile 1](./screenshots/Emp_profile.png)<br>Employee Profile 1 | ![Employee Profile 2](./screenshots/Emp_profile-2.png)<br>Employee Profile 2 |
-| ![Settings](./screenshots/Settings.png)<br>Settings | ![Dark Theme Employee](./screenshots/Dark_theme_employee.png)<br>Dark Theme Employee |
-
-</details>
-
-<details>
-<summary>Notices and Holidays</summary>
-
-| Screenshot | Screenshot |
-|---|---|
-| ![Notice Board](./screenshots/Notice.png)<br>Notice Board | ![Notice Announcement](./screenshots/Notice_announcement.png)<br>Notice Announcement |
-| ![Holidays](./screenshots/Holidays.png)<br>Holidays |  |
-
-</details>
+| Employee Login | ![Employee Login](./Screenshots/Employee_login.png) |
+| Employee Dashboard | ![Employee Dashboard](./Screenshots/Employee_dashboard.png) |
+| Employee Attendance | ![Employee Attendance](./Screenshots/Employee_attendance.png) |
+| Employee Leave Management | ![Employee Leave Management](./Screenshots/Employee_leavePortal.png) |
+| Employee Salary History | ![Employee Salary History](./Screenshots/Emp_salary_history.png) |
+| Payslip | ![Payslip](./Screenshots/Emp_Payslip.png) |
+| Employee Performance | ![Employee Performance](./Screenshots/Emp_Performance.png) |
+| Notice Announcement | ![Notice Announcement](./Screenshots/Notice_announcement.png) |
+| Employee Profile | ![Employee Profile](./Screenshots/Emp_profile.png) |
+| Settings | ![Settings](./Screenshots/Settings.png) |
 
 ---
 
