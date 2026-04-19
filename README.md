@@ -107,37 +107,40 @@ The **Employee Management System (EMS)** is a full-stack web application designe
 ## 📸 Screenshots
 ### Admin Screenshots
 
-| Login Page | Admin Dashboard |
+| Page | Screenshots |
 |---|---|
-| ![Login Page](./screenshots/Admin_login.png) | ![Admin Dashboard](./screenshots/Admin_Dashboard-1.png) |
-| Employee List | Add Employee |
-| ![Employee List](./screenshots/Employee_List.png) | ![Add Employee](./screenshots/Add_New_Employee.png) |
-| Update Employee | Financial Insights |
-| ![Update Employee](./screenshots/Update_Employee.png) | ![Financial Insights](./screenshots/Financial_insights.png) |
-| Generate Salary | Manage Attendance |
-| ![Generate Salary](./screenshots/Generate_Salary-1.png) | ![Manage Attendance](./screenshots/Manage_attendance.png) |
-| Attendance History | Performance |
-| ![Attendance History](./screenshots/Admin_attendance_history-1.png) | ![Performance](./screenshots/performance.png) |
-| Notice | Salary History |
-| ![Notice](./screenshots/Notice.png) | ![Salary History](./screenshots/Admin_salary_history-1.png) |
-| Leave Management | Holidays |
-| ![Leave Management](./screenshots/Leave_management.png) | ![Holidays](./screenshots/Holidays.png) |
-| Activity Logs |  |
-| ![Activity Logs](./screenshots/Activity_log.png) |  |
+| Login Page | ![Login Page](./screenshots/Admin_login.png) |
+| Admin Dashboard | ![Admin Dashboard 1](./screenshots/Admin_Dashboard-1.png)<br>![Admin Dashboard 2](./screenshots/Admin_Dashboard-2.png) |
+| Employee List | ![Employee List](./screenshots/Employee_List.png) |
+| Add Employee | ![Add Employee](./screenshots/Add_New_Employee.png) |
+| Update Employee | ![Update Employee](./screenshots/Update_Employee.png) |
+| Financial Insights | ![Financial Insights](./screenshots/Financial_insights.png) |
+| Generate Salary | ![Generate Salary 1](./screenshots/Generate_Salary-1.png)<br>![Generate Salary 2](./screenshots/Generate_Salary-2.png) |
+| Manage Attendance | ![Manage Attendance](./screenshots/Manage_attendance.png) |
+| Attendance History | ![Attendance History 1](./screenshots/Admin_attendance_history-1.png)<br>![Attendance History 2](./screenshots/Admin_attendance_history-2.png)<br>![Attendance History 3](./screenshots/Admin_attendance_history-3.png) |
+| Performance | ![Performance](./screenshots/performance.png) |
+| Notice | ![Notice](./screenshots/Notice.png) |
+| Salary History | ![Salary History 1](./screenshots/Admin_salary_history-1.png)<br>![Salary History 2](./screenshots/Admin_salary_history-2.png) |
+| Leave Management | ![Leave Management](./screenshots/Leave_management.png) |
+| Holidays | ![Holidays](./screenshots/Holidays.png) |
+| Activity Logs | ![Activity Logs](./screenshots/Activity_log.png) |
+| Admin Dark Theme | ![Admin Dark Theme](./screenshots/Dark_theme_Admin.png) |
 
 ### Employee Screenshots
 
-| Employee Login | Employee Dashboard |
+| Page | Screenshots |
 |---|---|
-| ![Employee Login](./screenshots/Employee_login.png) | ![Employee Dashboard](./screenshots/Employee_dashboard.png) |
-| Employee Attendance | Employee Leave Management |
-| ![Employee Attendance](./screenshots/Employee_attendance.png) | ![Employee Leave Management](./screenshots/Employee_leavePortal.png) |
-| Employee Salary History | Payslip |
-| ![Employee Salary History](./screenshots/Emp_salary_history.png) | ![Payslip](./screenshots/Emp_Payslip.png) |
-| Employee Performance | Notice Announcement |
-| ![Employee Performance](./screenshots/Emp_Performance.png) | ![Notice Announcement](./screenshots/Notice_announcement.png) |
-| Employee Profile | Settings |
-| ![Employee Profile](./screenshots/Emp_profile.png) | ![Settings](./screenshots/Settings.png) |
+| Employee Login | ![Employee Login](./screenshots/Employee_login.png) |
+| Employee Dashboard | ![Employee Dashboard](./screenshots/Employee_dashboard.png) |
+| Employee Attendance | ![Employee Attendance](./screenshots/Employee_attendance.png) |
+| Employee Leave Management | ![Employee Leave Management](./screenshots/Employee_leavePortal.png) |
+| Employee Salary History | ![Employee Salary History](./screenshots/Emp_salary_history.png) |
+| Payslip | ![Payslip 1](./screenshots/Emp_Payslip.png)<br>![Payslip 2](./screenshots/Emp_Payslip-2.png) |
+| Employee Performance | ![Employee Performance](./screenshots/Emp_Performance.png) |
+| Notice Announcement | ![Notice Announcement](./screenshots/Notice_announcement.png) |
+| Employee Profile | ![Employee Profile 1](./screenshots/Emp_profile.png)<br>![Employee Profile 2](./screenshots/Emp_profile-2.png) |
+| Settings | ![Settings](./screenshots/Settings.png) |
+| Employee Dark Theme | ![Employee Dark Theme](./screenshots/Dark_theme_employee.png) |
 
 ---
 
@@ -415,7 +418,7 @@ For questions, bug reports, or feature requests, please create an issue on GitHu
 
 ---
 
-**Made with ❤️ by the Development Team**
+**Made with ❤️ by the D**
 
-*Last Updated: April 8, 2024*</content>
+*Last Updated: April 18, 2026*</content>
 <parameter name="filePath">/Applications/XAMPP/xamppfiles/htdocs/ems/README.md
