@@ -240,7 +240,7 @@ http://localhost/ems/
 - Username: `amit.singh` 
 - Password: `password123`
 
-(Employee username is same before @ in his email)
+(Employee username is same before @ in his email)               
 ⚠️ **Important**: Change default passwords immediately in production
 
 ---
