@@ -234,11 +234,11 @@ http://localhost/ems/
 
 **Admin Account:**
 - Username: `admin`
-- Password: `password`
+- Password: `admin123`
 
-**Employee Account:**
-- Username: `emp001`
-- Password: `password`
+**Employee Account:** 
+- Username: `amit.singh` (Employee username is same before @ in his email)
+- Password: `password123`
 
 ⚠️ **Important**: Change default passwords immediately in production
 
@@ -418,7 +418,7 @@ For questions, bug reports, or feature requests, please create an issue on GitHu
 
 ---
 
-**Made with ❤️ by the D**
+**Made with ❤️ by the Dev**
 
 *Last Updated: April 18, 2026*</content>
 <parameter name="filePath">/Applications/XAMPP/xamppfiles/htdocs/ems/README.md
